@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Admin Access</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+```
+    .box {
+        background: #222;
+        padding: 30px;
+        border-radius: 10px;
+        width: 300px;
+        text-align: center;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: none;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background: crimson;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Admin Access</h2>
+
+```
+<form action="/real-admin-login" method="post">
+    <input type="text" name="username" placeholder="Admin ID">
+    <input type="password" name="password" placeholder="Password">
+    <button type="submit">Login</button>
+</form>
+```
+
+</div>
+
+</body>
+</html>

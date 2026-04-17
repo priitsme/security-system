@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f6f8;
+        }
+
+```
+    .navbar {
+        background: #1f2937;
+        color: white;
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin: 15px 0;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .status {
+        color: green;
+        font-weight: bold;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="navbar">Admin Panel</div>
+
+<div class="container">
+    <div class="card">
+        <h3>System Status</h3>
+        <p class="status">All systems operational</p>
+    </div>
+
+```
+<div class="card">
+    <h3>User Database</h3>
+    <p>Accessing secure records...</p>
+</div>
+
+<div class="card">
+    <h3>Server Logs</h3>
+    <p>Last sync: 2 minutes ago</p>
+</div>
+```
+
+</div>
+
+<script>
+fetch("/admin-log");
+</script>
+
+</body>
+</html>
